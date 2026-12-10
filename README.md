@@ -1,6 +1,8 @@
-# Karpathy Zero to Hero — Learning Notes
+# Karpathy Zero to Hero — My Deep Learning Notes
 
-These are my follow-along notebooks, personal notes, and experiments while studying Andrej Karpathy's [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) series and [makemore](https://github.com/karpathy/makemore). The implementations follow the course.
+This repository documents my hands-on study of Andrej Karpathy's [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) series and [makemore](https://github.com/karpathy/makemore).
+
+I wrote and annotated these notebooks as I worked through the material: implementing the ideas in PyTorch, explaining concepts in my own words, deriving gradients step by step, and experimenting with model initialization, activations, BatchNorm, and optimization. They include extensive code comments, written explanations, equations, handwritten diagrams, and saved experiment outputs—not just code snapshots. The course guided the topics; these notebooks are my own learning notes and implementations.
 
 ## Notebooks
 
@@ -8,9 +10,9 @@ These are my follow-along notebooks, personal notes, and experiments while study
 
 1. [Bigram character language model](notebooks/part-01-bigram-language-model.ipynb) — character counts and next-character probabilities.
 2. [MLP character language model](notebooks/part-02-mlp-character-language-model.ipynb) — embeddings, batches, and train/validation/test splits.
-3. [Activations, gradients, and BatchNorm](notebooks/part-03-activations-gradients-batchnorm.ipynb)
-4. [Initialization and BatchNorm](notebooks/part-03-initialization-and-batchnorm.ipynb)
-5. [Manual backprop exercises](notebooks/part-04-manual-backprop-exercises.ipynb)
+3. [Activations, gradients, and BatchNorm](notebooks/part-03-activations-gradients-batchnorm.ipynb) — investigate activation and gradient behavior during training.
+4. [Initialization and BatchNorm](notebooks/part-03-initialization-and-batchnorm.ipynb) — detailed experiments with weight initialization, activation distributions, and normalization.
+5. [Manual backprop exercises](notebooks/part-04-manual-backprop-exercises.ipynb) — work through the gradient calculations and implement backpropagation by hand.
 6. [WaveNet](notebooks/part-05-wavenet.ipynb) — hierarchical character context and a WaveNet-style model.
 
 ## Publication notes
