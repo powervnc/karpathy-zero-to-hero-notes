@@ -1,6 +1,6 @@
 # Karpathy Zero to Hero — Learning Notes
 
-These are my follow-along notebooks, personal notes, and experiments while studying Andrej Karpathy's [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) series and [makemore](https://github.com/karpathy/makemore). The implementations follow the course; they are learning exercises, not independent original models.
+These are my follow-along notebooks, personal notes, and experiments while studying Andrej Karpathy's [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) series and [makemore](https://github.com/karpathy/makemore). The implementations follow the course.
 
 ## Notebooks
 
@@ -16,4 +16,4 @@ These are my follow-along notebooks, personal notes, and experiments while study
 
 ## Publication notes
 
-Notebook outputs and Colab execution metadata have been removed from these copies. Illustrations without a verifiable source were omitted; my handwritten notes are retained. The notebook code and lesson structure are based on Karpathy's course materials. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and license information.
+Original notebook outputs and figures are retained. Most figures are my handwritten notes; other figures are included for educational use. Colab execution metadata that identifies my account has been removed. The notebook code and lesson structure are based on Karpathy's course materials. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and license information.
