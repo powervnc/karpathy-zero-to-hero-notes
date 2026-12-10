@@ -10,9 +10,8 @@ These are my follow-along notebooks, personal notes, and experiments while study
 2. [MLP character language model](notebooks/part-02-mlp-character-language-model.ipynb) — embeddings, batches, and train/validation/test splits.
 3. [Activations, gradients, and BatchNorm](notebooks/part-03-activations-gradients-batchnorm.ipynb)
 4. [Initialization and BatchNorm](notebooks/part-03-initialization-and-batchnorm.ipynb)
-5. [Becoming a backprop ninja](notebooks/part-04-backprop-ninja.ipynb) — manually deriving and implementing backpropagation.
-6. [Manual backprop exercises](notebooks/part-04-manual-backprop-exercises.ipynb)
-7. [WaveNet](notebooks/part-05-wavenet.ipynb) — hierarchical character context and a WaveNet-style model.
+5. [Manual backprop exercises](notebooks/part-04-manual-backprop-exercises.ipynb)
+6. [WaveNet](notebooks/part-05-wavenet.ipynb) — hierarchical character context and a WaveNet-style model.
 
 ## Publication notes
 
