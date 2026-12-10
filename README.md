@@ -2,6 +2,8 @@
 
 This repository documents my hands-on study of Andrej Karpathy's [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) series and [makemore](https://github.com/karpathy/makemore).
 
+Built character-level language models in PyTorch to learn and generate names, while exploring neural-network training and optimization from first principles.
+
 I wrote and annotated these notebooks as I worked through the material: implementing the ideas in PyTorch, explaining concepts in my own words, deriving gradients step by step, and experimenting with model initialization, activations, BatchNorm, and optimization. They include extensive code comments, written explanations, equations, handwritten diagrams, and saved experiment outputs—not just code snapshots. The course guided the topics; these notebooks are my own learning notes and implementations.
 
 ## Notebooks
